@@ -6,28 +6,28 @@
 
 Bounty page: https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d
 
-A wide-eyed ginger tabby sits behind a wooden table next to a freshly
-knocked-over red coffee mug, coffee pooled across the boards and two
-coffee paw prints trailing away from the spill. The caption reads
-"I was nowhere near it."
+A ginger cat sits on a cafe counter next to a red mug lying on its
+side, coffee still in it and a spill spreading across the wood. Paw
+prints lead away from the puddle, a yellow evidence marker numbered 1
+stands by the service bell, and the cat squints off to the side
+instead of meeting anyone's eye. The caption reads "I want my
+lawyer."
 
 `main.py` (standard library only) copies the committed `entry.png`
 (1024x1024) to the output directory.
 
 ## Imagery disclosure
 
-The picture is a composite built from freely licensed real photographs
+The picture is a composite of two freely licensed real photographs
 under the Pexels License (free to use, attribution not required, given
-here anyway), with the spill, paw prints and caption added during
-compositing:
+here anyway). The spill, paw prints, evidence marker and caption were
+added during compositing:
 
-- Cat: "Adorable close-up of a ginger tabby cat with vivid eyes" by
-  Jéssica Sanches, https://www.pexels.com/photo/5187054/
-- Red mug: "A red coffee cup sitting on top of a piano" by
-  Begüm Arıcı, https://www.pexels.com/photo/19971153/
+- Cat on the cafe counter: Pexels photo 31244282,
+  https://www.pexels.com/photo/31244282/
+- Red mug of black coffee: Pexels photo 2113129,
+  https://www.pexels.com/photo/2113129/
   (cut out and rotated onto its side)
-- Wooden tabletop: "A Platform Made of Wooden Planks" by
-  Engin Akyurt, https://www.pexels.com/photo/8346401/
 
 ## Run
 
